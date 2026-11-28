@@ -2278,9 +2278,9 @@
    "name": "Orochi Chris — The Vessel of the Flame",
    "url": "https://raw.githubusercontent.com/yusib147/sf3-content/main/skepterbeats-orochichris-pack.zip",
    "type": "fighter",
-   "version": 1,
-   "size_bytes": 5984463,
-   "sha256": "39b6a4ae0d86424e22ebf36686c7046d789de2ba093a8d648e65d524a44575d4",
+   "version": 2,
+   "size_bytes": 6003517,
+   "sha256": "7b2b365970050ca523dc10a46d2d362cb00a3daafc40e277a11b3c3103db784a",
    "summary": "One new fighter: Orochi Chris, mid-boss, with his full Fightcade kit. Built for arc 'The Seal Is Not a Weapon' (Arc 4).",
    "fighters": [
     "orochichris"
